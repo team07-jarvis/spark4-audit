@@ -1,0 +1,167 @@
+<!-- ============================================================================
+   Spark4 Domain Audit & Retainer Kit — GitHub Pages Offer Page
+   CONFIGURE THESE BEFORE DEPLOYING:
+     CONTACT_EMAIL:    replace with your real contact email
+     BOOKING_URL:      replace with your real booking / calendar link
+   ============================================================================ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Domain Security Audit &amp; Drift Monitor — Spark4</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #020617; --panel: rgba(15, 23, 42, 0.78); --border: rgba(255,255,255,0.12);
+    --spec: rgba(56, 189, 248, 0.35); --text: #f1f5f9; --muted: #94a3b8;
+    --emerald: #16a34a; --amber: #d97706; --red: #dc2626; --blue: #38bdf8;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.6;
+  }
+  .glass {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-top: 1px solid var(--spec);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.22);
+    backdrop-filter: blur(12px);
+  }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  .spotlight {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    z-index: -1;
+    background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(14,165,233,0.10), transparent),
+                radial-gradient(ellipse 60% 40% at 90% 10%, rgba(56,211,238,0.06), transparent);
+    pointer-events: none;
+  }
+  header { padding: 60px 0 40px; }
+  .logo { font-weight: 800; letter-spacing: -0.03em; font-size: 28px; color: var(--text); }
+  .logo .spark { color: var(--blue); }
+  h1 { font-size: 42px; line-height: 1.1; letter-spacing: -0.03em; margin: 16px 0 18px; }
+  h1 .gold { color: var(--amber); }
+  .lead { color: var(--muted); font-size: 18px; max-width: 720px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin: 40px 0; }
+  .card { padding: 32px; border-radius: 16px; display: flex; flex-direction: column; }
+  .card h3 { font-size: 20px; margin-bottom: 10px; letter-spacing: -0.02em; }
+  .card p { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+  .price { font-size: 48px; font-variant-numeric: tabular-nums; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+  .price .currency { font-size: 20px; vertical-align: top; }
+  .price .period { font-size: 15px; color: var(--muted); }
+  ul.checks { list-style: none; color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+  ul.checks li { padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+  ul.checks li::before { content: "✓ "; color: var(--emerald); font-weight: 800; margin-right: 8px; }
+  .cta { display: inline-block; padding: 14px 28px; background: var(--amber); color: #020617;
+    font-weight: 800; text-decoration: none; border-radius: 10px; letter-spacing: -0.01em; font-size: 15px;
+    text-align: center; }
+  .cta:hover { filter: brightness(1.1); }
+  .cta.secondary { background: transparent; color: var(--blue); border: 1px solid var(--border); }
+  .section-title { font-size: 20px; font-weight: 700; margin: 50px 0 18px; letter-spacing: -0.02em; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 12px; }
+  th, td { text-align: left; padding: 7px 10px; border: 1px solid rgba(255,255,255,0.12); }
+  th { background: rgba(255,255,255,0.05); color: #cbd5e1; }
+  .badge { display: inline-block; padding: 1px 7px; border-radius: 9px; font-size: 10px; font-weight: 700; text-transform: uppercase; }
+  .b-pass { background: var(--emerald); color: #fff; }
+  .b-warn { background: var(--amber); color: #020617; }
+  .b-critical { background: var(--red); color: #fff; }
+  pre.json { background: #0b0c10; border: 1px solid var(--border); border-radius: 10px;
+    padding: 14px; font-size: 11px; overflow: auto; color: #22d3ee; margin-top: 10px; }
+  .footer { padding: 50px 0; color: var(--muted); font-size: 12px; border-top: 1px solid var(--border); }
+  .footer a { color: var(--blue); text-decoration: none; }
+  @media (max-width: 640px) {
+    h1 { font-size: 30px; }
+    .grid-2 { grid-template-columns: 1fr; }
+    .price { font-size: 34px; }
+  }
+</style>
+</head>
+<body>
+<div class="spotlight"></div>
+<div class="container">
+  <header>
+    <div class="logo">Spark4 <span class="spark">Audit Kit</span></div>
+    <h1>Domain Security Audit &amp; <span class="gold">Drift Monitor</span></h1>
+    <p class="lead">Stop guessing where your clients' domains are exposed. One audit produces a
+    0–100 security score per domain; a daily zero-noise delta monitor alerts you <em>only on
+    regressions</em> — SSL expiry, lost HSTS/CSP, broken SPF/DMARC — before their customers notice.</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card glass">
+      <h3>1 &bull; Trojan Horse Domain Audit</h3>
+      <p>We audit up to 25 domains across DNS, SSL/TLS, HTTP headers, HSTS redirect
+      chains, and email security (SPF/DMARC/DKIM/MX). Each domain gets a 0–100 score,
+      A–F grade, and a PASS/WARN/CRITICAL verdict.</p>
+      <div class="price"><span class="currency">$</span>299<span class="period"> one-time</span></div>
+      <ul class="checks">
+        <li>DNS, SSL/TLS, HSTS, CSP, header audit</li>
+        <li>SPF, DMARC, DKIM, MX email-security check</li>
+        <li>Client-ready MD / HTML / JSON report</li>
+      </ul>
+      <a href="#" class="cta secondary">Request Audit</a>
+    </div>
+    <div class="card glass">
+      <h3>2 &bull; White-Label Drift Monitor Retainer</h3>
+      <p>A stateful daily delta monitor watches up to 25 client domains and webhooks
+      you <em>only on regressions</em> — score drops, lost security controls, expiring
+      certificates. No noise, just billable events.</p>
+      <div class="price"><span class="currency">$</span>199<span class="period"> / month</span></div>
+      <ul class="checks">
+        <li>Daily SSL/TLS/HSTS/CSP/header monitoring</li>
+        <li>Zero-noise regression webhooks (Slack/Discord)</li>
+        <li>Monthly client red-flag report</li>
+      </ul>
+      <a href="#" class="cta">Start Retainer</a>
+    </div>
+  </div>
+
+  <div class="section-title">Redacted Sample Audit Table</div>
+  <table>
+    <thead>
+      <tr><th>Domain</th><th>Score</th><th>Grade</th><th>Verdict</th><th>SSL</th><th>HSTS</th><th>SPF</th><th>DMARC</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>client-a.example</td><td class="b-pass">92</td><td>A</td><td class="b-pass">PASS</td><td>valid</td><td>yes</td><td>hardfail</td><td>reject</td></tr>
+      <tr><td>client-b.example</td><td class="b-warn">68</td><td>D</td><td class="b-warn">WARN</td><td>valid</td><td>no</td><td>softfail</td><td>none</td></tr>
+      <tr><td>client-c.example</td><td class="b-critical">41</td><td>F</td><td class="b-critical">CRITICAL</td><td>expired</td><td>no</td><td>missing</td><td>missing</td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-title">Sample Webhook JSON Preview (regression alert)</div>
+  <pre class="json"><code>{
+  "summary": "Domain audit regressions detected (2)",
+  "domain": "client-c.example",
+  "events": [
+    {
+      "domain": "client-c.example",
+      "severity": "critical",
+      "field": "dmarc_policy",
+      "previous_value": "reject",
+      "current_value": "missing",
+      "summary": "client-c.example: DMARC weakened reject -> missing"
+    },
+    {
+      "domain": "client-c.example",
+      "severity": "critical",
+      "field": "ssl_expiry_tier",
+      "previous_value": "ok",
+      "current_value": "critical",
+      "summary": "client-c.example: SSL expiry tier ok -> critical"
+    }
+  ]
+}</code></pre>
+
+  <div style="margin-top:50px; text-align:center;">
+    <a href="mailto:{team07.jarvis@gmail.com}?subject=Domain%20Security%20Retainer" class="cta">Book a Consultation</a>
+    <a href="{BOOKING_URL}" class="cta secondary" style="margin-left:12px;">View Calendar</a>
+  </div>
+
+  <div class="footer">
+    Spark4 Domain Audit Kit &middot; Pure Python &bull; No Apify SDK &bull; Zero external API keys required for the scan.<br>
+    <a href="#">View on GitHub</a> &middot; <a href="#">Docs</a>
+  </div>
+</div>
+</body>
+</html>
